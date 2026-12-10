@@ -1,0 +1,25 @@
+# 本仓库是纯笔记仓库（Markdown + 图片），仅需忽略系统/编辑器生成的杂项文件。
+# 注意：图片统一放在 Git使用指南.assets/ 下，务必随仓库提交，不要加入忽略规则。
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器临时文件与备份
+*.swp
+*.swo
+*.tmp
+*~
+*.bak
+
+# Obsidian 配置目录（如误将本仓库用作 Obsidian 库，避免提交配置）
+.obsidian/
+
+# 私钥与凭据类文件（绝不应进入仓库）
+*.pem
+*.key
+id_rsa
+id_ed25519
+*.jks
+*.keystore
